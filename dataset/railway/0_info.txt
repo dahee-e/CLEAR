@@ -1,0 +1,24 @@
+============================================================
+  Indian Railway Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 301
+  Edges       |E| : 1224
+  Communities |C| : 24
+  Avg. degree     : 8.13
+  Max. degree     : 48
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  Chakraborty, Tanmoy, et al. 'On the permanence of vertices in network communities.'SIGKDD 2014.
+
+============================================================

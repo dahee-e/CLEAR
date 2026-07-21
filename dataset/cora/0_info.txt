@@ -1,0 +1,24 @@
+============================================================
+  Cora Citation Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 2708
+  Edges       |E| : 5278
+  Communities |C| : 7
+  Avg. degree     : 3.9
+  Max. degree     : 168
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  Revisiting Semi-Supervised Learning with Graph Embeddings. Zhilin Yang, William W. Cohen, Ruslan Salakhutdinov. ICML 2016.
+
+============================================================

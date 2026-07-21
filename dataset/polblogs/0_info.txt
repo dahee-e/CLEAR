@@ -1,0 +1,24 @@
+============================================================
+  Political Blogs Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 1224
+  Edges       |E| : 16718
+  Communities |C| : 2
+  Avg. degree     : 27.32
+  Max. degree     : 351
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  L.A. Adamic and N. Glance, 'The political blogosphere and the 2004 U.S. election,' WWW Workshop on the Weblogging Ecosystem, 2005.
+
+============================================================

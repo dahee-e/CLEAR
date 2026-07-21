@@ -1,0 +1,24 @@
+============================================================
+  Strike Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 24
+  Edges       |E| : 38
+  Communities |C| : 3
+  Avg. degree     : 3.17
+  Max. degree     : 7
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  J.H. Michael, 'Labor dispute reconciliation in a forest products manufacturing facility,' Forest Products Journal, 47 (1997), 41-45.
+
+============================================================

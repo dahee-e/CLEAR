@@ -1,0 +1,24 @@
+============================================================
+  Mexican Political Elite Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 35
+  Edges       |E| : 117
+  Communities |C| : 2
+  Avg. degree     : 6.69
+  Max. degree     : 17
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  J. Gil-Mendieta and S. Schmidt, 'The political network in Mexico'(in: Social Networks 18 (1996), 4: 355-381).
+
+============================================================

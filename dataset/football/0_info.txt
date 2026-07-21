@@ -1,0 +1,24 @@
+============================================================
+  American College Football
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 115
+  Edges       |E| : 613
+  Communities |C| : 12
+  Avg. degree     : 10.66
+  Max. degree     : 12
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  M. Girvan and M.E.J. Newman, 'Community structure in social and biological networks,' PNAS, 99(12):7821–7826, 2002.
+
+============================================================

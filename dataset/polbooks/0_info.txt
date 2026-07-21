@@ -1,0 +1,24 @@
+============================================================
+  Political Books Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 105
+  Edges       |E| : 441
+  Communities |C| : 3
+  Avg. degree     : 8.4
+  Max. degree     : 25
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  V. Krebs, unpublished, http://www.orgnet.com/, 2004.Jérôme Kunegis. KONECT – The Koblenz Network Collection. In Proc. Int. Conf. on World Wide Web Companion, pages 1343–1350, 2013.
+
+============================================================

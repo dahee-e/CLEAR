@@ -1,0 +1,24 @@
+============================================================
+  Zachary's Karate Club
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 34
+  Edges       |E| : 78
+  Communities |C| : 2
+  Avg. degree     : 4.59
+  Max. degree     : 17
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  W.W. Zachary, 'An information flow model for conflict and fission in small groups,' Journal of Anthropological Research, 33(4):452–473, 1977.
+
+============================================================

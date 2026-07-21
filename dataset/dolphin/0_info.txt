@@ -1,0 +1,24 @@
+============================================================
+  Dolphin Network
+============================================================
+
+[ Network Statistics ]
+------------------------------------------------------------
+  Nodes       |V| : 62
+  Edges       |E| : 159
+  Communities |C| : 2
+  Avg. degree     : 5.13
+  Max. degree     : 12
+
+[ Files ]
+------------------------------------------------------------
+  network.dat   : edge list (node_id1  node_id2)
+  community.dat : community labels
+                  - Format A (default) : node_id  community_id
+                  - Format B (cora/citeseer) : node_id1 node_id2 ... (per community)
+
+[ Reference ]
+------------------------------------------------------------
+  Unknown
+
+============================================================
