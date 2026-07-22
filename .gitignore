@@ -1,0 +1,37 @@
+# Shell / R scripts
+*.sh
+*.R
+
+# Excluded python scripts
+cora_dataset_convert.py
+export_results.py
+network_stats.py
+recalculate_metrics.py
+community_rewiring.py
+
+# Logs / results / temp outputs
+logs/
+logs_emb/
+logs_gcn/
+results/
+temp/
+
+# Data / plots (regeneratable)
+plots/
+
+# dataset/: keep only 0_info.txt, community.dat, network.dat per subfolder
+dataset/*
+!dataset/*/
+dataset/*/*
+!dataset/*/0_info.txt
+!dataset/*/community.dat
+!dataset/*/network.dat
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.idea/
+.claude/
+.DS_Store

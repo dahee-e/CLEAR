@@ -13,8 +13,6 @@ import numpy as np
 import networkx as nx
 from sklearn.preprocessing import normalize
 from sklearn.metrics import normalized_mutual_info_score, adjusted_rand_score
-from sklearn.cluster import SpectralClustering
-from itertools import combinations
 from typing import Optional
 import warnings
 warnings.filterwarnings("ignore")
